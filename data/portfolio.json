@@ -1,0 +1,161 @@
+{
+  "personalInfo": {
+    "name": "Jeah L. Labastida",
+    "fullName": "Jeah Legaspo Labastida",
+    "monogram": "JEAH LABASTIDA",
+    "greeting": "HELLO, I'M",
+    "title": "BSIT Student | Aspiring IT Professional",
+    "tagline": "Still learning, always growing, and creating with purpose.",
+    "motto": "Learning. Building. Growing.",
+    "image": "images/profile.webp",
+    "email": "Labastidajeah6@gmail.com",
+    "location": "Butuan City, Agusan del Norte, Philippines",
+    "program": "Bachelor of Science in Information Technology",
+    "yearLevel": "Third Year",
+    "about": [
+      "I am a third-year Bachelor of Science in Information Technology student at Caraga State University with an interest in programming and web development. Despite the challenges I encounter in my studies, I remain committed to learning and improving my technical skills.",
+      "My goal is to become a competent IT professional and full-stack developer who creates practical and user-friendly digital solutions. In my free time, I enjoy playing online games, watching anime, and exploring new technologies."
+    ],
+    "contactMessage": " As an aspiring IT professional, I am still developing my skills and gaining confidence in my abilities. I am open to internships, collaborations, and opportunities where I can learn, gain practical experience, and grow both personally and professionally. Feel free to connect with me!",
+    "age": 21,
+    "university": "Caraga State University",
+    "skillsNote": "Foundational and developing skills that I continue to practice."
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "",
+      "icon": "code"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "work"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "icon": "code",
+      "items": [
+        "C",
+        "C++",
+        "JavaScript",
+        "Python",
+        "Basic PHP"
+      ]
+    },
+    {
+      "category": "Frontend Development",
+      "icon": "screen",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "Vue.js",
+        "Nuxt.js",
+        "Responsive Web Design"
+      ]
+    },
+    {
+      "category": "Backend Development",
+      "icon": "server",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "REST APIs",
+        "Prisma ORM"
+      ]
+    },
+    {
+      "category": "Database Management",
+      "icon": "data",
+      "items": [
+        "PostgreSQL",
+        "SQL",
+        "Relational Database Design"
+      ]
+    },
+    {
+      "category": "Development Tools",
+      "icon": "tool",
+      "items": [
+        "GitHub",
+        "Visual Studio Code",
+        "Postman"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "CSU Planner",
+      "description": "A full-stack student productivity and academic planning app for organizing tasks, schedules, academic progress, and learning resources.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "Nuxt.js",
+        "Vue.js",
+        "NestJS",
+        "Prisma ORM",
+        "PostgreSQL"
+      ],
+      "link": "",
+      "imageAlt": "Screenshot of CSU Planner"
+    },
+    {
+      "title": "Lakbay Caraga",
+      "description": "A tourism web application for discovering destinations in the Caraga Region, accessing travel information, and exploring inquiry and booking features.",
+      "image": "images/project2.jpg",
+      "technologies": [],
+      "link": "https://github.com/Jeahlabastida/Lakbay-Caraga.git",
+      "imageAlt": "Screenshot of Lakbay Caraga"
+    },
+    {
+      "title": "Thesis Archive Management System",
+      "description": "A group software engineering project (CSC 106) for managing, searching and viewing thesis records, with student and admin roles. Designed for the Department of Business Administration at Father Saturnino Urios University. My role: system analyst.",
+      "image": "images/project3.jpg",
+      "technologies": [
+        "Java Servlets",
+        "JSP",
+        "HTML",
+        "CSS",
+        "PostgreSQL",
+        "Figma"
+      ],
+      "link": "https://github.com/JovanRom20/student-archive-system-portal",
+      "imageAlt": "Screenshot of Thesis Archive Management System"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023 – Present",
+      "description": "Currently pursuing a degree in Information Technology, developing knowledge and skills in programming, web development, database management, and information systems."
+    },
+    {
+      "institution": "Saint Joseph Institute of Technology",
+      "program": "Science, Technology, Engineering, and Mathematics (STEM)",
+      "years": "2021 – 2023",
+      "description": "Completed senior high school under the STEM strand, developing foundational knowledge in science, mathematics, and technology."
+    },
+    {
+      "institution": "Pedro D. Duncano National High School",
+      "program": "Junior High School",
+      "years": "Graduated 2021",
+      "description": "Completed junior high school education and developed foundational academic and personal skills."
+    }
+  ],
+  "cta": [
+    {
+      "label": "View My Projects",
+      "url": "#projects"
+    },
+    {
+      "label": "Contact Me",
+      "url": "#contact"
+    }
+  ],
+  "footer": {
+    "copyright": "© 2026 Jeah L. Labastida. All rights reserved.",
+    "tagline": "Designed with passion and built with purpose."
+  }
+}

@@ -1,0 +1,100 @@
+/* ---------- Palette ---------- */
+:root{--cream:#F6F1EA;--latte:#EADFD3;--mocha:#8B6B4E;--mocha-deep:#6F523A;--espresso:#3B2A20;--taupe:#7A6A5E;--taupe-deep:#66574C;--ivory:#FFFCF8;--line:#D8C9BA;--shadow:0 14px 36px rgba(59,42,32,.09)}
+/* ---------- Base ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--cream);color:var(--espresso);font:400 1rem/1.7 "DM Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,.logo{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.25}
+h1{font-size:clamp(2.3rem,5vw,3.8rem)}h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:2rem}h3{font-size:1.2rem;margin-bottom:.5rem}
+a{color:var(--mocha-deep)}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--mocha);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1180px);margin:auto}
+section{padding:5.5rem 0}.band{background:var(--ivory);border-block:1px solid var(--line)}
+.muted{color:var(--taupe-deep)}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* ---------- Navigation ---------- */
+header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:72px;flex-wrap:wrap}
+.logo{font-size:1.6rem;text-decoration:none;color:var(--espresso)}
+nav ul{display:flex;gap:2rem;list-style:none}
+nav ul a{color:var(--espresso);text-decoration:none;padding:.4rem 0;border-bottom:2px solid transparent;transition:border-color .25s}
+nav ul a:hover,nav ul a[aria-current]{border-color:var(--mocha)}
+#menu{display:none}
+/* ---------- Buttons, cards, tags ---------- */
+.btn{display:inline-flex;gap:.5rem;align-items:center;padding:.7rem 1.35rem;border:1px solid var(--mocha);border-radius:10px;background:var(--mocha);color:#fff;font:500 .95rem "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--mocha-deep)}
+.btn.ghost{background:transparent;color:var(--mocha-deep)}.btn.ghost:hover{background:var(--latte)}
+.row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:1.5rem}
+.card{background:var(--ivory);border:1px solid var(--line);border-radius:16px;padding:1.6rem;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin-top:1rem}
+.tags li{background:var(--latte);border-radius:99px;padding:.15rem .75rem;font-size:.85rem}
+/* ---------- Hero and about ---------- */
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:4.5rem;align-items:center}
+.hello{letter-spacing:.18em;font-size:.85rem;color:var(--mocha-deep);font-weight:700}
+.role{font-size:1.2rem;margin:.8rem 0}
+.portrait{position:relative;width:100%;max-width:410px;margin:auto}
+.portrait::before{content:"";position:absolute;inset:-18px -18px 40px 40px;background:var(--latte);border-radius:200px 200px 16px 16px}
+.frame{position:relative;aspect-ratio:4/5;width:100%;object-fit:cover;border:1px solid var(--mocha);border-radius:200px 200px 16px 16px;background:var(--ivory)}
+.float{position:absolute;bottom:24px;left:-14px;background:var(--ivory);padding:.7rem 1.1rem;border-radius:10px;box-shadow:var(--shadow);font-family:Lora,Georgia,serif}
+.about{grid-template-columns:.7fr 1.3fr}
+.about .frame{max-width:320px;margin:auto;border-radius:16px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px solid var(--line);margin-top:2rem;padding-top:1.5rem}
+dt{font-size:.85rem;color:var(--taupe-deep)}dd{font-weight:500}
+/* ---------- Skills, projects, education ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.4rem}
+.card>svg{width:28px;height:28px;color:var(--mocha);margin-bottom:1rem}
+.project{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.shot{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--latte)}
+.body{padding:1.5rem;display:flex;flex-direction:column;flex:1}
+.body .row{margin-top:auto;padding-top:1.2rem}
+.num{font-size:.85rem;color:var(--mocha-deep)}
+.timeline{list-style:none;border-left:1px solid var(--mocha);max-width:760px}
+.timeline li{position:relative;padding:0 0 2.4rem 2rem}.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--cream);border:2px solid var(--mocha)}
+/* ---------- Contact and footer ---------- */
+.contact{align-items:start;grid-template-columns:.8fr 1.2fr}
+.info{list-style:none;margin-top:1.5rem}.info li{display:flex;gap:.8rem;align-items:center;margin-bottom:.8rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:500}.full{grid-column:1/-1}
+input,textarea{width:100%;font:inherit;color:inherit;padding:.75rem;border:1px solid var(--mocha);border-radius:10px;background:var(--cream)}
+input:user-invalid,textarea:user-invalid{border:2px solid #8C2F1F}
+footer{background:var(--espresso);color:var(--latte);padding:3rem 0}
+footer a,footer .logo{color:var(--ivory)}
+/* ---------- Motion and responsive ---------- */
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.fade.show{opacity:1;transform:none}
+@media(max-width:850px){
+ .js #menu{display:inline-flex}
+ .js nav ul{display:none}.js nav ul.open{display:flex}
+ nav ul{width:100%;flex-direction:column;gap:.5rem;padding-bottom:1rem}
+ .two,.about,.contact{grid-template-columns:1fr;gap:3rem}
+ section{padding:3.75rem 0}
+}
+@media(max-width:520px){form,dl{grid-template-columns:1fr}.float{left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* ---------- Final project additions ---------- */
+[hidden]{display:none!important}
+#status{text-align:center;padding:4rem 1rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.filters button{padding:.35rem .9rem}
+.filters [aria-pressed="true"]{background:var(--mocha);color:#fff}
+#top{position:fixed;right:1rem;bottom:1rem;z-index:6}
+.actions{display:flex;gap:.5rem}
+:root[data-theme="dark"]{--cream:#1F1713;--latte:#44342A;--ivory:#2B201A;--espresso:#F6F1EA;--taupe-deep:#CDBBAC;--mocha-deep:#D9B99B}
+[data-theme="dark"] .btn:not(.ghost):hover{background:#5C432F}
+[data-theme="dark"] footer{background:#140E0B;color:#CDBBAC}
+[data-theme="dark"] footer a,[data-theme="dark"] footer .logo{color:#F6F1EA}
+@media(max-width:850px){nav ul{order:3}}
+
+:root[data-theme="dark"]{--line:#55433A}
+#skills-note{margin-bottom:1.5rem}
+.row a svg{margin-right:.35rem;vertical-align:middle}
+nav ul{align-items:center}
+#theme{padding:.35rem .9rem}
+@media(max-width:850px){nav ul{align-items:flex-start}}
+/* Square profile photo, no backdrop or shadow */
+.portrait::before{display:none}
+.portrait .frame,.about .frame{aspect-ratio:1/1;border-radius:12px;object-position:center top;box-shadow:none}
+.float{box-shadow:none;border:1px solid var(--line)}
+/* Motto sits under the profile photo */
+.portrait .float{position:static;display:block;margin-top:1rem;padding:0;background:none;border:0;text-align:center}

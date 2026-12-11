@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<svg style="display:none">
+ <symbol id="code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+ <symbol id="screen" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM8 21h8m-4-4v4"/></symbol>
+ <symbol id="server" viewBox="0 0 24 24"><path d="M4 4h16v6H4zm0 10h16v6H4zM8 7h.01M8 17h.01"/></symbol>
+ <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+ <symbol id="tool" viewBox="0 0 24 24"><path d="M14 6a5 5 0 0 0 6 6l-9 9-4-4 9-9z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zm0 1 9 7 9-7"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2"/></symbol>
+ <symbol id="work" viewBox="0 0 24 24"><path d="M3 8h18v12H3zm6 0V4h6v4M3 13h18"/></symbol>
+</svg>
+<header><nav class="wrap" aria-label="Main">
+ <a class="logo" id="logo" href="#home"></a>
+ <div class="actions"><button id="menu" class="btn ghost" aria-expanded="false" aria-controls="links">Menu</button></div>
+ <ul id="links"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li><li><button id="theme" class="btn ghost" aria-pressed="false">Dark mode</button></li></ul>
+</nav></header>
+<div id="status"><p id="status-text" role="status">Loading portfolio…</p><button id="retry" class="btn" hidden>Try again</button></div>
+<main hidden>
+ <section id="home"><div class="wrap two"><div id="hero"></div><figure class="portrait" id="portrait"></figure></div></section>
+ <section id="about" class="band"><div class="wrap two about"><figure id="about-photo"></figure><article><h2>About Me</h2><div id="bio"></div><dl id="facts"></dl></article></div></section>
+ <section id="skills"><div class="wrap"><h2>Technical Skills</h2><p class="muted" id="skills-note"></p><div class="grid" id="skill-grid"></div></div></section>
+ <section id="projects" class="band"><div class="wrap"><h2>Featured Projects</h2><div class="grid" id="project-grid"></div></div></section>
+ <section id="education"><div class="wrap"><h2>Educational Background</h2><ol class="timeline" id="schools"></ol></div></section>
+ <section id="contact" class="band"><div class="wrap two contact">
+  <div><h2>Let’s Work Together</h2><p class="muted" id="message"></p><ul class="info" id="contacts"></ul></div>
+  <form id="form" novalidate>
+   <label>Full Name<input name="name" autocomplete="name" required></label>
+   <label>Email Address<input name="email" type="email" autocomplete="email" required></label>
+   <label class="full">Subject<input name="subject" required></label>
+   <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+   <p class="full muted">This form opens a draft in your email app.</p>
+   <div><button class="btn">Send Message</button></div>
+  </form>
+ </div></section>
+</main>
+<footer><div class="wrap" id="footer"></div></footer>
+<button id="top" class="btn" aria-label="Back to top" hidden>↑</button>
+</body>
+</html>
